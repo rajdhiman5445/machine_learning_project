@@ -1,2 +1,0 @@
-# PLACEHOLDER: replace this file with `pip freeze` output from the Colab runtime
-# used for the project. See docs/ENVIRONMENT.md for the one cell that produces it.

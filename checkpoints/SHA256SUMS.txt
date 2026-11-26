@@ -1,0 +1,2 @@
+57e80050d71a846ec705bc235f75f59f9833ed3fd2e0efa5f25739ca5670485f  checkpoints/augmented_cnn_best.pth
+612d97e4cd8b2ccbd010fd429a4c974db2283f673f28aeae22d737bab77e63c8  checkpoints/baseline_cnn_best.pth
