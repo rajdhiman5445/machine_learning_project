@@ -1,0 +1,32 @@
+Q1. Did noise augmentation improve performance on noisy audio (familiar noise)?
+    Accuracy gain +5.65 pp, macro-F1 gain +0.052
+      at  0 dB: +6.85 pp
+      at  5 dB: +5.85 pp
+      at 10 dB: +4.25 pp
+
+Q2. Did it improve performance under UNSEEN noise?
+    Accuracy gain -0.48 pp, macro-F1 gain -0.012
+      at  0 dB: +0.12 pp
+      at  5 dB: -0.87 pp
+      at 10 dB: -0.69 pp
+    Augmented model better in 6/12 unseen environment×SNR conditions
+
+Q3. Did clean-audio performance decrease?
+    Clean accuracy: Baseline 49.25% → Augmented 42.25% (-7.00 pp)
+    Clean macro-F1: 0.463 → 0.371 (-0.092)
+
+Q4. Does unseen noise cause a larger drop than familiar noise?
+    Baseline : familiar drop 17.55 pp, unseen drop 14.26 pp
+    Augmented: familiar drop 4.90 pp, unseen drop 7.74 pp
+    Note: the unseen environments are also acoustically different (outdoor/transport, mostly
+    low-frequency noise), so this compares both novelty and difficulty of the noise.
+
+Q5. Trade-off: robustness vs clean accuracy
+    Baseline : clean 49.25%, mean noisy 33.34%, gap 15.91 pp
+    Augmented: clean 42.25%, mean noisy 35.93%, gap 6.32 pp
+
+Q6. Were the improvements consistent across sound classes?
+    Unseen noise: F1 improved for 22/50 classes, worse for 27
+    Largest gains: ['door_wood_knock', 'mouse_click', 'rain']; largest losses: ['keyboard_typing', 'frog', 'train']
+    Most noise-sensitive (baseline): ['glass_breaking', 'breathing', 'door_wood_knock', 'rooster', 'cow']
+    Hardest under noise (both models): ['fireworks', 'glass_breaking', 'coughing', 'engine', 'clapping']

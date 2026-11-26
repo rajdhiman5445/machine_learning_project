@@ -1,0 +1,10 @@
+noise_type,snr_db,Acc gain (pp),Macro-F1 gain
+Familiar,0,6.854,0.068
+Familiar,5,5.854,0.054
+Familiar,10,4.25,0.035
+Familiar,all,5.653,0.052
+Unseen,0,0.125,-0.002
+Unseen,5,-0.875,-0.015
+Unseen,10,-0.688,-0.017
+Unseen,all,-0.479,-0.012
+Clean,-,-7.0,-0.092

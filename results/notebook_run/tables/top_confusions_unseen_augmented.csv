@@ -1,0 +1,11 @@
+Unnamed: 0,True class,Predicted as,Count,% of true class
+0,train,sea_waves,185,64.2
+1,airplane,wind,177,61.5
+2,clapping,sea_waves,141,49.0
+3,fireworks,footsteps,128,44.4
+4,hen,chirping_birds,125,43.4
+5,mouse_click,crackling_fire,122,42.4
+6,rain,sea_waves,116,40.3
+7,keyboard_typing,crackling_fire,114,39.6
+8,rooster,cat,111,38.5
+9,engine,sea_waves,105,36.5

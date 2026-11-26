@@ -1,0 +1,7 @@
+BASELINE CNN
+Accuracy: 49.25 %
+Macro-F1: 0.4628
+
+AUGMENTED CNN
+Accuracy: 42.25 %
+Macro-F1: 0.3713

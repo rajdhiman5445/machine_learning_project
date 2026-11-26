@@ -1,0 +1,3 @@
+Unnamed: 0,Model,Accuracy (%),Macro-F1
+0,Baseline CNN,49.25,0.462835
+1,Augmented CNN,42.25,0.371326

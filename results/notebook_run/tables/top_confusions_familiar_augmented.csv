@@ -1,0 +1,11 @@
+Unnamed: 0,True class,Predicted as,Count,% of true class
+0,rooster,cat,190,66.0
+1,train,sea_waves,184,63.9
+2,clapping,sea_waves,143,49.7
+3,airplane,wind,141,49.0
+4,fireworks,footsteps,130,45.1
+5,hen,chirping_birds,110,38.2
+6,mouse_click,crackling_fire,110,38.2
+7,engine,sea_waves,106,36.8
+8,chainsaw,vacuum_cleaner,101,35.1
+9,glass_breaking,can_opening,99,34.4

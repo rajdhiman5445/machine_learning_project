@@ -1,0 +1,11 @@
+Unnamed: 0,True class,Predicted as,Count,% of true class
+0,cow,sheep,138,47.9
+1,fireworks,crackling_fire,135,46.9
+2,rooster,cat,123,42.7
+3,washing_machine,chainsaw,122,42.4
+4,car_horn,chainsaw,110,38.2
+5,wind,sheep,109,37.8
+6,insects,chainsaw,105,36.5
+7,breathing,pig,101,35.1
+8,mouse_click,crackling_fire,99,34.4
+9,chainsaw,vacuum_cleaner,96,33.3

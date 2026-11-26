@@ -1,0 +1,9 @@
+noise_type,snr_db | environment,0,5,10
+Familiar,DKITCHEN,6.92,6.83,5.67
+Familiar,DLIVING,10.75,9.67,7.08
+Familiar,OMEETING,7.0,7.33,4.67
+Familiar,OOFFICE,2.75,-0.42,-0.42
+Unseen,NPARK,0.33,0.33,1.5
+Unseen,STRAFFIC,-2.17,-1.58,0.33
+Unseen,TBUS,2.17,-0.17,-0.58
+Unseen,TCAR,0.17,-2.08,-4.0

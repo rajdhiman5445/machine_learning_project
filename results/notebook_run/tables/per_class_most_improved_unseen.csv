@@ -1,0 +1,11 @@
+Unnamed: 0,class,major_group,base_clean,aug_clean,base_familiar,aug_familiar,base_unseen,aug_unseen,aug_gain_unseen
+20,door_wood_knock,Interior / domestic,0.8,0.615,0.171,0.714,0.422,0.68,0.258
+33,mouse_click,Interior / domestic,0.222,0.429,0.097,0.465,0.166,0.38,0.214
+36,rain,Natural soundscapes & water,0.571,0.875,0.497,0.718,0.409,0.623,0.214
+35,pouring_water,Natural soundscapes & water,0.696,0.8,0.635,0.803,0.608,0.775,0.167
+41,sneezing,Human non-speech,0.526,0.286,0.034,0.292,0.098,0.263,0.165
+13,cow,Animals,0.875,0.667,0.337,0.601,0.486,0.616,0.131
+32,laughing,Human non-speech,0.364,0.667,0.357,0.508,0.331,0.453,0.121
+40,siren,Exterior / urban,0.533,0.8,0.448,0.6,0.535,0.647,0.112
+44,toilet_flush,Natural soundscapes & water,0.538,0.625,0.418,0.477,0.359,0.446,0.087
+4,car_horn,Exterior / urban,0.571,0.182,0.134,0.242,0.163,0.249,0.085

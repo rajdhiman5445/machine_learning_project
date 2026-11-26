@@ -1,0 +1,11 @@
+Unnamed: 0,class,major_group,base_clean,aug_clean,base_familiar,aug_familiar,base_unseen,aug_unseen,base_noise_drop
+26,glass_breaking,Interior / domestic,0.667,0.0,0.007,0.014,0.021,0.0,0.653
+1,breathing,Human non-speech,0.667,0.333,0.108,0.144,0.199,0.175,0.513
+20,door_wood_knock,Interior / domestic,0.8,0.615,0.171,0.714,0.422,0.68,0.503
+37,rooster,Animals,0.64,0.636,0.0,0.278,0.329,0.381,0.475
+13,cow,Animals,0.875,0.667,0.337,0.601,0.486,0.616,0.464
+41,sneezing,Human non-speech,0.526,0.286,0.034,0.292,0.098,0.263,0.46
+4,car_horn,Exterior / urban,0.571,0.182,0.134,0.242,0.163,0.249,0.423
+43,thunderstorm,Natural soundscapes & water,0.8,0.75,0.418,0.494,0.459,0.521,0.362
+7,chirping_birds,Natural soundscapes & water,0.571,0.421,0.217,0.384,0.241,0.288,0.343
+42,snoring,Human non-speech,0.667,0.5,0.296,0.35,0.359,0.27,0.339

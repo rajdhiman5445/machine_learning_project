@@ -1,0 +1,11 @@
+Unnamed: 0,class,major_group,base_clean,aug_clean,base_familiar,aug_familiar,base_unseen,aug_unseen,noisy_f1_both
+23,fireworks,Exterior / urban,0.0,0.0,0.0,0.034,0.0,0.0,0.009
+26,glass_breaking,Interior / domestic,0.667,0.0,0.007,0.014,0.021,0.0,0.01
+12,coughing,Human non-speech,0.133,0.0,0.0,0.007,0.007,0.033,0.012
+22,engine,Exterior / urban,0.133,0.0,0.028,0.0,0.054,0.0,0.021
+9,clapping,Human non-speech,0.0,0.167,0.0,0.106,0.005,0.089,0.05
+28,helicopter,Exterior / urban,0.154,0.0,0.048,0.02,0.096,0.051,0.053
+19,door_wood_creaks,Interior / domestic,0.0,0.182,0.016,0.115,0.019,0.069,0.055
+21,drinking_sipping,Human non-speech,0.167,0.0,0.083,0.0,0.223,0.033,0.085
+48,water_drops,Natural soundscapes & water,0.211,0.0,0.138,0.028,0.13,0.071,0.092
+25,frog,Animals,0.4,0.0,0.255,0.0,0.3,0.0,0.139

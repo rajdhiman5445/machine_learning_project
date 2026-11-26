@@ -1,0 +1,17 @@
+Unnamed: 0,noise_type,snr_db,model,Accuracy (%),Macro-F1,Acc drop vs clean (pp),F1 drop vs clean
+0,Familiar,0,Augmented,33.31 ± 4.61,0.300 ± 0.042,8.94,0.072
+1,Familiar,0,Baseline,26.46 ± 7.64,0.231 ± 0.075,22.79,0.232
+2,Familiar,5,Augmented,38.00 ± 3.01,0.338 ± 0.031,4.25,0.033
+3,Familiar,5,Baseline,32.15 ± 7.26,0.284 ± 0.077,17.1,0.179
+4,Familiar,10,Augmented,40.75 ± 1.41,0.364 ± 0.019,1.5,0.007
+5,Familiar,10,Baseline,36.50 ± 4.62,0.330 ± 0.052,12.75,0.133
+6,Unseen,0,Augmented,29.40 ± 11.09,0.259 ± 0.111,12.85,0.112
+7,Unseen,0,Baseline,29.27 ± 10.05,0.261 ± 0.103,19.98,0.202
+8,Unseen,5,Augmented,34.98 ± 7.78,0.312 ± 0.071,7.27,0.059
+9,Unseen,5,Baseline,35.85 ± 8.22,0.327 ± 0.088,13.4,0.135
+10,Unseen,10,Augmented,39.15 ± 4.46,0.351 ± 0.043,3.1,0.02
+11,Unseen,10,Baseline,39.83 ± 6.53,0.369 ± 0.073,9.42,0.094
+12,Familiar,all,Augmented,37.35 ± 4.37,0.334 ± 0.040,4.9,0.037
+13,Familiar,all,Baseline,31.70 ± 7.39,0.282 ± 0.075,17.55,0.181
+14,Unseen,all,Augmented,34.51 ± 8.54,0.307 ± 0.082,7.74,0.064
+15,Unseen,all,Baseline,34.99 ± 8.85,0.319 ± 0.093,14.26,0.144
