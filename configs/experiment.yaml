@@ -1,0 +1,42 @@
+# Experiment configuration.
+# Values match the final notebook run (notebooks/Environmental_Sound_Classifier_final.ipynb).
+# Changing any of these values will change the results.
+
+seed: 42
+
+# Preprocessing (Section 3 of the notebook)
+audio:
+  sample_rate: 22050      # every clip is resampled to this rate (Hz)
+  duration_s: 5           # clips are padded/trimmed to exactly 5 s
+  n_mels: 128
+  n_fft: 2048
+  hop_length: 512
+
+# ESC-50 predefined folds (Section 4)
+split:
+  train_folds: [1, 2, 3]
+  val_fold: 4
+  test_fold: 5
+
+# Training (Sections 5 and 9); identical for both experiments
+training:
+  batch_size: 32
+  epochs: 30
+  optimizer: adam
+  learning_rate: 0.001
+  num_classes: 50
+  dropout: 0.3
+
+# DEMAND background noise (Sections 6-8)
+noise:
+  zenodo_record: 1227121
+  familiar_environments: [DKITCHEN, DLIVING, OOFFICE, OMEETING]   # used for augmentation
+  unseen_environments:   [STRAFFIC, TCAR, TBUS, NPARK]            # never used in training
+  training_channel: ch01.wav       # one channel per environment for augmentation
+  train_snr_db: [0, 5, 10]
+
+# Repeated noisy evaluation (Section 12)
+evaluation:
+  snr_db: [0, 5, 10]
+  num_trials: 3
+  seed: 42                # trial t uses np.random.default_rng(seed + t)

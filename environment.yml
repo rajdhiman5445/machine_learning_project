@@ -1,0 +1,27 @@
+# Conda environment.  Create with:
+#   conda env create -f environment.yml
+#   conda activate esc-noise
+# For GPU training, replace `cpuonly` with e.g. `pytorch-cuda=12.1` and add the `nvidia` channel.
+name: esc-noise
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pytorch>=2.2
+  - cpuonly
+  - numpy>=1.26,<3
+  - pandas>=2.0
+  - scipy>=1.11
+  - scikit-learn>=1.3
+  - matplotlib>=3.7
+  - tqdm>=4.65
+  - pyyaml>=6.0
+  - lxml>=4.9
+  - jupyter
+  - git
+  - pip
+  - pip:
+      - librosa>=0.10,<0.12
+      - soundfile>=0.12
+      - soxr>=0.3
