@@ -1,19 +1,13 @@
-# Python >= 3.10 (the submitted run used Google Colab, Python 3.12, T4 GPU).
-# Install:  pip install -r requirements.txt
-# For a CUDA build of PyTorch follow https://pytorch.org/get-started/locally/
-#
-# The exact package versions of the submitted Colab run are recorded in
-# requirements-colab-lock.txt (see docs/ENVIRONMENT.md for how it was produced).
-torch>=2.2
-numpy>=1.26,<3
-pandas>=2.0
-scipy>=1.11
-librosa>=0.10,<0.12     # >=0.10 uses soxr_hq resampling by default (affects features)
-soundfile>=0.12
-soxr>=0.3
-scikit-learn>=1.3
-matplotlib>=3.7
-tqdm>=4.65
-PyYAML>=6.0
-lxml>=4.9               # only for scripts/extract_notebook_outputs.py
-jupyter>=1.0            # only to open the notebook locally
+# Google Colab environment (Python 3.12, NVIDIA T4 GPU).
+# Install: pip install -r requirements.txt
+torch==2.8.0
+numpy==2.0.2
+pandas==2.2.2
+scipy==1.16.2
+librosa==0.11.0
+soundfile==0.13.1
+scikit-learn==1.6.1
+matplotlib==3.10.0
+tqdm==4.67.1
+PyYAML==6.0.3
+lxml==5.4.0

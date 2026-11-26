@@ -41,9 +41,8 @@ Section 14 for limitations.
 .
 ├── README.md                     ← this file: overview + how to reproduce
 ├── REPRODUCIBILITY.md            ← reproducibility declaration, artifacts, determinism notes
-├── requirements.txt              ← pip environment
+├── requirements.txt              ← pip environment (Colab versions)
 ├── environment.yml               ← conda environment
-├── requirements-colab-lock.txt   ← exact package versions of the submitted Colab run
 ├── configs/
 │   └── experiment.yaml           ← every hyper-parameter and seed
 ├── notebooks/
@@ -71,8 +70,7 @@ Section 14 for limitations.
 ├── results/notebook_run/         ← figures, tables and logs of the submitted run
 ├── data/                         ← datasets are downloaded here (git-ignored; see data/README.md)
 └── docs/
-    ├── COMMIT_LOG.md             ← commit hashes and timestamps
-    └── ENVIRONMENT.md            ← hardware/software of the submitted run
+    └── COMMIT_LOG.md             ← commit hashes and timestamps
 ```
 
 Dataset files are **not** committed; both datasets are public and downloaded by a script
@@ -103,8 +101,8 @@ conda env create -f environment.yml
 conda activate esc-noise
 ```
 
-To match the submitted run exactly, use `pip install -r requirements-colab-lock.txt` on
-Google Colab with a T4 GPU (see [Reproducibility](REPRODUCIBILITY.md#expected-agreement)).
+The original run used Google Colab (Python 3.12, T4 GPU); `requirements.txt` lists the
+matching package versions.
 
 ### 2. Download the data (about 3-4 GB of disk including extracted files)
 
